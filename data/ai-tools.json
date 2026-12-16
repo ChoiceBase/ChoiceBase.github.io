@@ -1590,5 +1590,19 @@
       "Infographics",
       "Free"
     ]
+  },
+  {
+    "id": "ai-tools-121",
+    "title": "Health Vietnam",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "description": "Free 15-language CC BY 4.0 health directory with 41 browser-private clinical and nutrition calculators (16 core WHO Asia-Pacific tools), 5 installable SKILL.md agent skills, and a zero-auth read-only Remote MCP server (https://healthvietnam.com/mcp, 6 tools) for informational health reference.",
+    "tags": [
+      "Agents",
+      "MCP",
+      "API",
+      "Research",
+      "Privacy",
+      "Free"
+    ]
   }
 ]
